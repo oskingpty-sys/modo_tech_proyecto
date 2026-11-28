@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cómo se generan las cuotas de una apuesta?</title>
+<link rel="icon" type="image/png" href="img/modotech.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <strong><a href="/">
+  <img src="img/modotech.png" alt="Modo Tech" width="100">
+</a>
+</strong>
+  <nav>
+    <a href="#concepto">Concepto</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#simulador">Simulador</a>
+    <a href="#multimedia">Multimedia</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+  <button id="sonido" aria-pressed="false">🔇 Sonido</button>
+</header>
+
+<section class="hero">
+  <div class="hero-txt reveal">
+    <h1>¿Cómo se generan las <span>cuotas</span> de una apuesta?</h1>
+    <p>Probabilidad, margen y mercado: descubre la matemática detrás de cada número que ves en una casa de apuestas.</p>
+    <a class="btn" href="#simulador">Probar el simulador</a>
+    <a class="btn" href="blog.html">📖 Leer el blog</a>
+  </div>
+  <div class="ball" aria-hidden="true">🎲</div>
+</section>
+
+<main>
+  <section id="concepto" class="wrap">
+    <h2 class="reveal">¿Qué es una cuota?</h2>
+    <div class="grid3">
+      <article class="card reveal"><h3>🎯 Probabilidad</h3><p>La cuota refleja la probabilidad estimada de un resultado. Cuota justa = 1 / probabilidad.</p></article>
+      <article class="card reveal"><h3>💰 Margen</h3><p>La casa reduce las cuotas para asegurar una ganancia llamada margen o <em>overround</em>.</p></article>
+      <article class="card reveal"><h3>⚖️ Mercado</h3><p>Si entran muchas apuestas a un lado, la cuota se ajusta para equilibrar el riesgo.</p></article>
+    </div>
+  </section>
+
+  <section id="proceso" class="wrap">
+    <h2 class="reveal">El proceso paso a paso</h2>
+    <ol class="steps">
+      <li class="reveal"><b>1</b><div><h3>Modelo estadístico</h3><p>Se analizan datos históricos, forma, lesiones y localía para estimar probabilidades.</p></div></li>
+      <li class="reveal"><b>2</b><div><h3>Cuota justa</h3><p>Se convierte cada probabilidad en cuota decimal: 1 / p.</p></div></li>
+      <li class="reveal"><b>3</b><div><h3>Se añade el margen</h3><p>Las probabilidades implícitas suman más de 100 %.</p></div></li>
+      <li class="reveal"><b>4</b><div><h3>Ajuste en vivo</h3><p>Los traders modifican cuotas según el dinero apostado y las noticias.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="simulador" class="wrap">
+    <h2 class="reveal">Simulador interactivo</h2>
+    <p class="sub">Ajusta las probabilidades de un partido y el margen de la casa.</p>
+    <div class="sim">
+      <div class="controls">
+        <label>Local: <output id="oH"></output>%<input type="range" id="pH" min="1" max="100" value="50"></label>
+        <label>Empate: <output id="oD"></output>%<input type="range" id="pD" min="1" max="100" value="25"></label>
+        <label>Visitante: <output id="oA"></output>%<input type="range" id="pA" min="1" max="100" value="25"></label>
+        <label>Margen de la casa: <output id="oM"></output>%<input type="range" id="m" min="0" max="15" value="6"></label>
+      </div>
+      <div class="results" id="res"></div>
+    </div>
+  </section>
+
+  <section id="multimedia" class="wrap">
+    <h2 class="reveal">Multimedia</h2>
+    <div class="media">
+      <figure>
+        <video controls preload="metadata" poster="assets/poster.jpg">
+          <source src="assets/video.mp4" type="video/mp4">
+          Tu navegador no soporta vídeo HTML5.
+        </video>
+        <figcaption>Vídeo explicativo (coloca tu archivo en assets/video.mp4)</figcaption>
+      </figure>
+      <figure>
+        <audio controls preload="none">
+          <source src="assets/audio.mp3" type="audio/mpeg">
+          Tu navegador no soporta audio HTML5.
+        </audio>
+        <figcaption>Podcast / narración (assets/audio.mp3)</figcaption>
+        <button class="btn" id="beep">🔊 Probar efecto de sonido</button>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap aviso reveal">
+    <strong>⚠️ Juego responsable:</strong> las apuestas conllevan riesgo de pérdida. Este sitio es solo educativo y no promueve apostar. Solo para mayores de edad.
+  </section>
+</main>
+
+<footer>© 2026 Modo Tech. Todos los derechos reservados.</footer>
+<script src="script.js"></script>
+</body>
+</html>
