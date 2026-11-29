@@ -35,6 +35,8 @@ input[type=range]{width:100%;accent-color:var(--acc)}
 .media{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
 figure{background:var(--card);padding:1rem;border-radius:1rem;display:flex;flex-direction:column;gap:.8rem}
 video,audio{width:100%;border-radius:.6rem;background:#000}
+#multimedia .media figure {display: flex;flex-direction: column;align-items: center;text-align: center;margin: 0 auto;}
+#multimedia iframe {max-width: 100%;display: block;}
 figcaption{font-size:.9rem;opacity:.75}
 .aviso{background:#7f1d1d55;border-left:4px solid #f87171;border-radius:.6rem;padding:1rem 1.2rem}
 footer{text-align:center;padding:2rem;opacity:.6}
